@@ -1,0 +1,22 @@
+PLAN FUTURO: JUEGO 1 VS 1 INTERACTIVO
+
+1. Inicio
+   - Jugador vs CPU.
+   - Ambos empiezan con 3 de Energía.
+   - Cada uno recibe una mano inicial de cartas.
+
+2. Sistema de Ataques
+   - Cada Pokémon tiene 2 ataques configurados:
+     * Ataque 1: Coste 1 energía (Daño moderado).
+     * Ataque 2: Coste 2 energías (Daño alto).
+
+3. Turno de Juego
+   a) Robar carta (Energía, Poción, etc).
+   b) Fase Principal:
+      - El jugador decide si usar carta de su mano.
+      - El jugador elige qué ataque usar (si tiene energía suficiente).
+   c) Turno Rival (IA Simple):
+      - La CPU ataca o se cura si tiene poca vida.
+
+4. Objetivo
+   - Reducir el HP del rival a 0.
